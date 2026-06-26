@@ -1,0 +1,11 @@
+{
+  "extends": "./.nuxt/tsconfig.json",
+  "exclude": [
+    "src_original",
+    "public/js_src",
+    "public/js",
+    "public/css_src",
+    "dist",
+    "node_modules"
+  ]
+}
