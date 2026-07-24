@@ -1,0 +1,160 @@
+{
+  "seo": {
+    "title": "AgentBoster — 多端协作的 AI Agent 平台",
+    "description": "连接 Web、CLI 与 Linux 执行节点的开源自托管 AI Agent 平台，内置可恢复工作流、沙箱执行与 L0/L1/L2 分层安全。"
+  },
+  "nav": {
+    "platform": "平台",
+    "workflow": "工作流",
+    "security": "安全",
+    "surfaces": "接入",
+    "github": "GitHub"
+  },
+  "demo": {
+    "newSession": "新建会话",
+    "workspace": "工作空间",
+    "conversations": "会话",
+    "agents": "Agents",
+    "memory": "记忆",
+    "recent": "最近运行",
+    "recentOne": "审计认证流程",
+    "recentTwo": "整理发布说明",
+    "selfHosted": "self-hosted",
+    "taskTitle": "认证流程安全审计",
+    "context": "共享上下文已同步",
+    "userMessage": "检查登录与设备配对流程，修掉发现的问题，并在完成前跑一遍相关测试。",
+    "agentMessage": "我会把接口审计交给子 Agent，同时在本机检查类型与测试；高风险操作会单独请求你的授权。",
+    "done": "完成",
+    "running": "运行中",
+    "placeholder": "向 AgentBoster 发送消息…",
+    "runtime": "运行时",
+    "workflow": "Workflow",
+    "plan": "拆解任务",
+    "delegate": "并行审计",
+    "verify": "验证改动",
+    "inProgress": "进行中",
+    "executionNodes": "执行节点",
+    "changedFiles": "变更文件"
+  },
+  "landing": {
+    "hero": {
+      "badge": "OPEN SOURCE · SELF-HOSTED · MIT",
+      "words": [
+        "在浏览器里协作的",
+        "在终端里写代码的",
+        "在沙箱里执行任务的",
+        "跨渠道持续工作的",
+        "可恢复、可审计的"
+      ],
+      "accent": "AI Agent 平台",
+      "description": "AgentBoster 把 Web、CLI 与 Linux 执行节点连接成一个持续运行的工作空间。\n一个会话，多种入口；任务中断后，从原地继续。",
+      "primary": "开始部署",
+      "secondary": "查看 GitHub",
+      "trustOne": "MIT 开源",
+      "trustTwo": "完全自托管",
+      "trustThree": "你的数据留在你的基础设施"
+    },
+    "planes": {
+      "web": "状态、编排与持久化",
+      "daemon": "沙箱与节点执行",
+      "cli": "本机工具与终端体验"
+    },
+    "platform": {
+      "eyebrow": "ONE CONTROL PLANE",
+      "title": "一个大脑，\n连接每个工作现场",
+      "description": "模型、会话、工具与权限由 Web 统一编排。浏览器、执行节点和终端只负责各自最擅长的事，却共享同一份任务上下文。",
+      "items": {
+        "web": {
+          "title": "Web 是唯一权威",
+          "description": "统一管理会话、模型、记忆、工作流、凭证与审计记录。"
+        },
+        "daemon": {
+          "title": "agentd 把任务放进沙箱",
+          "description": "Linux 执行节点可水平扩展，负责浏览器、文件与命令执行。"
+        },
+        "cli": {
+          "title": "CLI 贴近本地代码",
+          "description": "终端保持轻量，本机工具结果通过安全通道回到同一条会话。"
+        }
+      },
+      "visual": {
+        "live": "CONTROL PLANE · LIVE",
+        "controlPlane": "single source of truth",
+        "state": "状态实时同步",
+        "route": "智能节点路由"
+      }
+    },
+    "workflow": {
+      "eyebrow": "DURABLE BY DEFAULT",
+      "title": "长任务会暂停，\n也会从原地回来",
+      "description": "每次模型调用、工具执行和子 Agent 协作都落在可恢复的 Workflow 步骤里。进程重启、节点离线或等待人工审批，都不会让任务从头再来。",
+      "metrics": {
+        "one": { "value": "STEP", "label": "逐步持久化" },
+        "two": { "value": "SSE", "label": "事件实时回灌" },
+        "three": { "value": "N→1", "label": "多端同一会话" }
+      },
+      "visual": {
+        "started": "启动于",
+        "task": "CURRENT TASK",
+        "taskName": "检查并修复认证流程",
+        "steps": {
+          "receive": { "title": "接收 CLI 请求", "description": "会话与设备身份已确认", "meta": "0.2s" },
+          "persist": { "title": "保存上下文", "description": "消息与运行状态写入 Postgres", "meta": "0.4s" },
+          "execute": { "title": "执行并行工具", "description": "agentd 与本地 CLI 同时工作", "meta": "RUNNING" },
+          "resume": { "title": "等待 L2 审批", "description": "批准后从当前步骤继续", "meta": "PAUSED" }
+        },
+        "resume": "进程重启后可从这里恢复",
+        "continue": "继续运行"
+      }
+    },
+    "security": {
+      "eyebrow": "BUILT-IN GUARDRAILS",
+      "title": "能力越强，\n边界越要清楚",
+      "description": "AgentBoster 不把“安全”藏进一条提示词。每个工具请求都经过独立的规则、风险判断和人工授权；任意一层都可以拒绝执行。",
+      "layers": {
+        "l0": { "title": "规则硬拦截", "description": "即时拒绝已知危险命令与越界访问。" },
+        "l1": { "title": "语义风险判断", "description": "由模型理解上下文并给出风险分数。" },
+        "l2": { "title": "用户最终授权", "description": "高风险动作必须由你明确批准。" }
+      },
+      "visual": {
+        "ruleCheck": "静态规则检查",
+        "noMatch": "未命中禁止模式",
+        "riskScore": "上下文风险评分",
+        "score": "中等风险 · 0.64",
+        "humanApproval": "人工授权",
+        "waiting": "敏感远程写操作",
+        "onlyYou": "只有你能放行这一步",
+        "deny": "拒绝",
+        "approve": "批准一次"
+      }
+    },
+    "surfaces": {
+      "eyebrow": "MEET IT ANYWHERE",
+      "title": "从浏览器到聊天软件，\n它都接得住",
+      "description": "入口可以很多，Agent 只有一个。跨渠道的消息、通知和工具结果都会回到同一套模型编排与会话状态。",
+      "connected": "CONNECTED"
+    },
+    "capabilities": {
+      "multiAgent": { "title": "多 Agent 协作", "description": "拆分、并发、汇总与交接，把复杂任务交给一组专长不同的 Agent。" },
+      "memory": { "title": "记忆与知识", "description": "内置记忆与向量检索，让上下文跨会话延续，不必每次从零解释。" },
+      "skills": { "title": "Skills 与 MCP", "description": "用可复用技能和标准协议接入工具，把新能力装进现有工作流。" },
+      "sandbox": { "title": "隔离执行", "description": "Docker、严格 Docker 与 LXC 三档沙箱，为不同任务配置最小权限。" },
+      "notifications": { "title": "主动通知", "description": "定时任务和后台工作完成后，通过你偏好的渠道主动找到你。" },
+      "models": { "title": "模型自由", "description": "统一接入 OpenAI、Anthropic、Google 与兼容服务，按任务选择模型。" }
+    },
+    "cta": {
+      "eyebrow": "YOUR INFRASTRUCTURE, YOUR AGENTS",
+      "title": "把 AgentBoster\n部署到你的基础设施",
+      "description": "从一个 Web 实例开始，需要更多执行力时再接入 agentd 与 CLI。架构可以渐进展开，数据和控制权始终属于你。",
+      "primary": "阅读部署指南",
+      "secondary": "浏览源码",
+      "note": "项目处于 1.0 前阶段，接口仍可能变化"
+    }
+  },
+  "footer": {
+    "tagline": "多端协作的开源 AI Agent 平台。\n让任务跨设备、跨渠道持续运行。",
+    "product": "产品",
+    "resources": "资源",
+    "openSource": "用开源构建"
+  }
+}

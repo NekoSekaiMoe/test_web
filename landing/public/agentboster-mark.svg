@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="mark" x1="8" y1="8" x2="57" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA"/>
+      <stop offset="0.52" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.2"/>
+    </filter>
+  </defs>
+  <path
+    d="M32 3c5.5 0 7.2 9.1 12 11.9 4.8 2.8 13.6-.9 16.4 3.9 2.7 4.8-4.3 10.6-4.3 16.2 0 5.5 7 11.4 4.3 16.2-2.8 4.8-11.6 1.1-16.4 3.9C39.2 57.9 37.5 61 32 61s-7.2-3.1-12-5.9c-4.8-2.8-13.6.9-16.4-3.9C.9 46.4 7.9 40.5 7.9 35c0-5.6-7-11.4-4.3-16.2 2.8-4.8 11.6-1.1 16.4-3.9C24.8 12.1 26.5 3 32 3Z"
+    fill="#2563EB"
+    opacity=".42"
+    filter="url(#glow)"
+  />
+  <path
+    d="M32 5c5.1 0 6.7 8.5 11.2 11.1 4.5 2.6 12.7-.8 15.3 3.7 2.6 4.4-4 9.9-4 15.2 0 5.2 6.6 10.7 4 15.2-2.6 4.5-10.8 1.1-15.3 3.7C38.7 56.5 37.1 59 32 59s-6.7-2.5-11.2-5.1c-4.5-2.6-12.7.8-15.3-3.7-2.6-4.5 4-10 4-15.2 0-5.3-6.6-10.8-4-15.2 2.6-4.5 10.8-1.1 15.3-3.7C25.3 13.5 26.9 5 32 5Z"
+    fill="url(#mark)"
+    stroke="#93C5FD"
+    stroke-opacity=".38"
+  />
+</svg>

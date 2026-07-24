@@ -1,0 +1,160 @@
+{
+  "seo": {
+    "title": "AgentBoster — Multi-surface AI Agent Platform",
+    "description": "An open-source, self-hosted AI agent platform connecting Web, CLI and Linux execution nodes with durable workflows, sandboxed execution and layered security."
+  },
+  "nav": {
+    "platform": "Platform",
+    "workflow": "Workflow",
+    "security": "Security",
+    "surfaces": "Surfaces",
+    "github": "GitHub"
+  },
+  "demo": {
+    "newSession": "New session",
+    "workspace": "Workspace",
+    "conversations": "Conversations",
+    "agents": "Agents",
+    "memory": "Memory",
+    "recent": "Recent runs",
+    "recentOne": "Audit authentication flow",
+    "recentTwo": "Prepare release notes",
+    "selfHosted": "self-hosted",
+    "taskTitle": "Authentication security audit",
+    "context": "Shared context synced",
+    "userMessage": "Review login and device pairing, fix what you find, then run the related tests before you finish.",
+    "agentMessage": "I’ll delegate the API audit to a sub-agent while checking types and tests locally. Risky actions will ask for your approval.",
+    "done": "done",
+    "running": "running",
+    "placeholder": "Message AgentBoster…",
+    "runtime": "Runtime",
+    "workflow": "Workflow",
+    "plan": "Plan task",
+    "delegate": "Parallel audit",
+    "verify": "Verify changes",
+    "inProgress": "in progress",
+    "executionNodes": "Execution nodes",
+    "changedFiles": "Changed files"
+  },
+  "landing": {
+    "hero": {
+      "badge": "OPEN SOURCE · SELF-HOSTED · MIT",
+      "words": [
+        "Collaborates in your browser",
+        "Codes inside your terminal",
+        "Acts inside a sandbox",
+        "Keeps working across channels",
+        "Resumable and auditable"
+      ],
+      "accent": "AI Agent Platform",
+      "description": "AgentBoster connects Web, CLI and Linux execution nodes into one workspace that keeps running.\nOne conversation, many surfaces — when work pauses, it resumes where it left off.",
+      "primary": "Start deploying",
+      "secondary": "View on GitHub",
+      "trustOne": "MIT licensed",
+      "trustTwo": "Fully self-hosted",
+      "trustThree": "Your data stays on your infrastructure"
+    },
+    "planes": {
+      "web": "State, orchestration and persistence",
+      "daemon": "Sandboxed node execution",
+      "cli": "Local tools and terminal UX"
+    },
+    "platform": {
+      "eyebrow": "ONE CONTROL PLANE",
+      "title": "One brain,\nevery place you work",
+      "description": "Models, conversations, tools and permissions are orchestrated by Web. The browser, execution nodes and terminal do what they do best while sharing the same task context.",
+      "items": {
+        "web": {
+          "title": "Web is the source of truth",
+          "description": "Conversations, models, memory, workflows, credentials and audits live in one place."
+        },
+        "daemon": {
+          "title": "agentd puts work in a sandbox",
+          "description": "Horizontally scalable Linux nodes run browsers, files and commands with isolation."
+        },
+        "cli": {
+          "title": "CLI stays close to local code",
+          "description": "A thin terminal client sends local tool results safely back into the same conversation."
+        }
+      },
+      "visual": {
+        "live": "CONTROL PLANE · LIVE",
+        "controlPlane": "single source of truth",
+        "state": "State synced live",
+        "route": "Smart node routing"
+      }
+    },
+    "workflow": {
+      "eyebrow": "DURABLE BY DEFAULT",
+      "title": "Long work can pause —\nand come back right here",
+      "description": "Every model call, tool execution and sub-agent handoff lands in a resumable workflow step. Restarts, offline nodes and human approvals never force a task back to the beginning.",
+      "metrics": {
+        "one": { "value": "STEP", "label": "Persisted incrementally" },
+        "two": { "value": "SSE", "label": "Events streamed back" },
+        "three": { "value": "N→1", "label": "Many surfaces, one session" }
+      },
+      "visual": {
+        "started": "started",
+        "task": "CURRENT TASK",
+        "taskName": "Review and repair authentication flow",
+        "steps": {
+          "receive": { "title": "Receive CLI request", "description": "Session and device identity verified", "meta": "0.2s" },
+          "persist": { "title": "Persist context", "description": "Messages and run state written to Postgres", "meta": "0.4s" },
+          "execute": { "title": "Run parallel tools", "description": "agentd and local CLI working together", "meta": "RUNNING" },
+          "resume": { "title": "Wait for L2 approval", "description": "Continue from this step after approval", "meta": "PAUSED" }
+        },
+        "resume": "Safe to resume here after a restart",
+        "continue": "Continue run"
+      }
+    },
+    "security": {
+      "eyebrow": "BUILT-IN GUARDRAILS",
+      "title": "More capability needs\nclearer boundaries",
+      "description": "AgentBoster does not hide security inside one prompt. Every tool request crosses independent rules, contextual risk scoring and human approval — any layer can refuse execution.",
+      "layers": {
+        "l0": { "title": "Hard rule blocking", "description": "Reject known-dangerous commands and boundary violations immediately." },
+        "l1": { "title": "Contextual risk scoring", "description": "A model understands the request in context and assigns risk." },
+        "l2": { "title": "Final user approval", "description": "High-risk actions only run after your explicit decision." }
+      },
+      "visual": {
+        "ruleCheck": "Static rule check",
+        "noMatch": "No blocked pattern matched",
+        "riskScore": "Context risk score",
+        "score": "Medium risk · 0.64",
+        "humanApproval": "Human approval",
+        "waiting": "Sensitive remote write",
+        "onlyYou": "Only you can release this step",
+        "deny": "Deny",
+        "approve": "Approve once"
+      }
+    },
+    "surfaces": {
+      "eyebrow": "MEET IT ANYWHERE",
+      "title": "From browser to chat,\nit meets you there",
+      "description": "There can be many entry points, but only one agent. Messages, notifications and tool results across channels return to the same orchestration and conversation state.",
+      "connected": "CONNECTED"
+    },
+    "capabilities": {
+      "multiAgent": { "title": "Multi-agent work", "description": "Split, parallelize, aggregate and hand off complex work to agents with distinct roles." },
+      "memory": { "title": "Memory and knowledge", "description": "Built-in memory and vector search carry context across conversations without repeated briefing." },
+      "skills": { "title": "Skills and MCP", "description": "Bring reusable skills and standard tool protocols into the workflows you already run." },
+      "sandbox": { "title": "Isolated execution", "description": "Docker, strict Docker and LXC profiles give each task the minimum permissions it needs." },
+      "notifications": { "title": "Proactive notifications", "description": "Scheduled and background work reaches you through the channel you prefer when it is done." },
+      "models": { "title": "Model freedom", "description": "Connect OpenAI, Anthropic, Google and compatible providers, then choose by task." }
+    },
+    "cta": {
+      "eyebrow": "YOUR INFRASTRUCTURE, YOUR AGENTS",
+      "title": "Deploy AgentBoster\non your infrastructure",
+      "description": "Start with one Web instance, then connect agentd and CLI when you need more execution power. The architecture grows gradually while your data and control remain yours.",
+      "primary": "Read deployment guide",
+      "secondary": "Browse source",
+      "note": "AgentBoster is pre-1.0; interfaces may still change"
+    }
+  },
+  "footer": {
+    "tagline": "An open-source AI agent platform for work\nthat keeps moving across surfaces and devices.",
+    "product": "Product",
+    "resources": "Resources",
+    "openSource": "Built in the open"
+  }
+}
